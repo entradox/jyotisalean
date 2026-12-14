@@ -1,0 +1,10 @@
+name = "jyotisalean"
+version = "0.1.0"
+defaultTargets = ["Jyotish", "jyotish-cert"]
+
+[[lean_lib]]
+name = "Jyotish"
+
+[[lean_exe]]
+name = "jyotish-cert"
+root = "Main"

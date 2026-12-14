@@ -1,0 +1,10 @@
+.lake/
+build/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.vscode/
+
+tools/anagata_real_parity.py
+docs/LAUNCH_POSTS.md
